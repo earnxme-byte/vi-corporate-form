@@ -1,0 +1,5 @@
+{
+  "name": "VI Corporate Connection Form",
+  "description": "A digital form for businesses to request VI corporate postpaid mobile connections. It captures company details, contact information, and connection requirements, and uses AI to generate a summary for the sales agent.",
+  "requestFramePermissions": []
+}
